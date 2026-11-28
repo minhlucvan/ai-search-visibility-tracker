@@ -10,6 +10,9 @@ Official model APIs only, with your own keys: OpenRouter (one key for all major 
 
 ![Sample output](assets/out/output-preview.png)
 
+## Use it as an MCP server
+The same engine ships as an MCP server for Claude, Cursor and other MCP clients: `npx -y @minhlucvan/ai-visibility-mcp`. Tools: `list_ai_models`, `check_ai_visibility`. Setup: [mcp/README.md](mcp/README.md).
+
 ## How it works
 - `src/llm.js`: OpenAI-compatible chat completions and Anthropic Messages clients; citation extraction from Perplexity `citations`/`search_results` and OpenRouter/OpenAI `url_citation` annotations.
 - `src/analyze.js`: brand matching on word boundaries (aliases and domains), first-mention rank, list position, snippet, cited domains, change classification.

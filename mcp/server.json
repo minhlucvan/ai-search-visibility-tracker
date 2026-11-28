@@ -1,0 +1,51 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.minhlucvan/ai-search-visibility-tracker",
+  "title": "AI Search Visibility: brand rank in ChatGPT, Claude, Gemini, Perplexity",
+  "description": "Does ChatGPT, Claude, Gemini or Perplexity mention your brand? Rank, competitors, citations, share o",
+  "repository": {
+    "url": "https://github.com/minhlucvan/ai-search-visibility-tracker",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "websiteUrl": "https://github.com/minhlucvan/ai-search-visibility-tracker/tree/main/mcp",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@minhlucvan/ai-visibility-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "OPENROUTER_API_KEY",
+          "description": "Recommended. One key for GPT, Claude, Gemini, Grok and Perplexity (with live web search).",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "PERPLEXITY_API_KEY",
+          "description": "Optional, direct Perplexity Sonar.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "OPENAI_API_KEY",
+          "description": "Optional; set OPENAI_MODELS too.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "ANTHROPIC_API_KEY",
+          "description": "Optional; set ANTHROPIC_MODELS too.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

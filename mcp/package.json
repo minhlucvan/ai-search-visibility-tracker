@@ -1,0 +1,42 @@
+{
+  "name": "@minhlucvan/ai-visibility-mcp",
+  "version": "0.1.0",
+  "description": "MCP server: check whether ChatGPT, Claude, Gemini, Grok and Perplexity mention your brand for buyer questions: rank, competitors, citations, share of voice and changes over time. Official APIs with your own keys (OpenRouter recommended).",
+  "type": "module",
+  "bin": {
+    "ai-visibility-mcp": "server.js"
+  },
+  "main": "server.js",
+  "files": [
+    "server.js",
+    "lib",
+    "README.md"
+  ],
+  "mcpName": "io.github.minhlucvan/ai-search-visibility-tracker",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "geo",
+    "generative-engine-optimization",
+    "llm-seo",
+    "ai-search",
+    "brand-monitoring",
+    "chatgpt",
+    "openrouter"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/minhlucvan/ai-search-visibility-tracker.git",
+    "directory": "mcp"
+  },
+  "homepage": "https://github.com/minhlucvan/ai-search-visibility-tracker/tree/main/mcp",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
