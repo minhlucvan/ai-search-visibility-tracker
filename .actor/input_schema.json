@@ -1,0 +1,210 @@
+{
+  "title": "AI Search Visibility Tracker: ChatGPT, Claude, Gemini Rank",
+  "description": "Track how ChatGPT, Claude, Gemini, Grok and Perplexity answer your buyers' questions: is your brand mentioned, at what rank, next to which competitors, with which cited sources. Share of voice per model and alerts when you gain or lose a spot. Official APIs with your own keys.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "brand": {
+      "title": "Your brand",
+      "type": "string",
+      "editor": "textfield",
+      "prefill": "HubSpot",
+      "description": "Brand name as people write it."
+    },
+    "brandAliases": {
+      "title": "Brand aliases",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Other spellings or product names, e.g. HubSpot CRM, Hub Spot."
+    },
+    "brandDomains": {
+      "title": "Brand domains",
+      "type": "array",
+      "editor": "stringList",
+      "prefill": [
+        "hubspot.com"
+      ],
+      "description": "Used to detect when answers cite your site."
+    },
+    "competitors": {
+      "title": "Competitors",
+      "type": "array",
+      "editor": "stringList",
+      "prefill": [
+        "Salesforce|salesforce.com",
+        "Pipedrive|pipedrive.com",
+        "Zoho CRM|Zoho|zoho.com"
+      ],
+      "description": "One per line: Name|alias|domain.com (aliases and domain optional)."
+    },
+    "prompts": {
+      "title": "Prompts (buyer questions)",
+      "type": "array",
+      "editor": "stringList",
+      "prefill": [
+        "What is the best CRM for a 10-person B2B startup?",
+        "Which CRM has the best free plan?"
+      ],
+      "description": "The questions your buyers ask AI assistants. 5-30 prompts is typical."
+    },
+    "openrouterApiKey": {
+      "title": "OpenRouter API key (recommended)",
+      "type": "string",
+      "editor": "textfield",
+      "isSecret": true,
+      "description": "One key for GPT, Claude, Gemini, Grok and Perplexity models: openrouter.ai/keys. You pay OpenRouter directly for tokens.",
+      "sectionCaption": "Models and API keys (your own)"
+    },
+    "openrouterModels": {
+      "title": "OpenRouter models",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Default: openai/gpt-6.2-astra, anthropic/claude-sonnet-5.5, google/gemini-4-neon, perplexity/sonar. Unknown ids are skipped with a warning."
+    },
+    "webSearch": {
+      "title": "Use live web search (OpenRouter :online)",
+      "type": "boolean",
+      "default": true,
+      "description": "Closer to what ChatGPT search and Perplexity show users, and returns cited URLs. Costs a little more per answer."
+    },
+    "perplexityApiKey": {
+      "title": "Perplexity API key",
+      "type": "string",
+      "editor": "textfield",
+      "isSecret": true,
+      "description": "Direct Perplexity Sonar API (always searches the web, returns citations)."
+    },
+    "perplexityModels": {
+      "title": "Perplexity models",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Default: sonar"
+    },
+    "openaiApiKey": {
+      "title": "OpenAI API key",
+      "type": "string",
+      "editor": "textfield",
+      "isSecret": true,
+      "description": ""
+    },
+    "openaiModels": {
+      "title": "OpenAI models",
+      "type": "array",
+      "editor": "stringList"
+    },
+    "anthropicApiKey": {
+      "title": "Anthropic API key",
+      "type": "string",
+      "editor": "textfield",
+      "isSecret": true,
+      "description": ""
+    },
+    "anthropicModels": {
+      "title": "Anthropic models",
+      "type": "array",
+      "editor": "stringList"
+    },
+    "customBaseUrl": {
+      "title": "Custom OpenAI-compatible base URL",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Any compatible router, e.g. https://platform-backend.topview.ai/v1"
+    },
+    "customApiKey": {
+      "title": "Custom API key",
+      "type": "string",
+      "editor": "textfield",
+      "isSecret": true,
+      "description": ""
+    },
+    "customModels": {
+      "title": "Custom models",
+      "type": "array",
+      "editor": "stringList"
+    },
+    "customApiFormat": {
+      "title": "Custom API format",
+      "type": "string",
+      "editor": "select",
+      "default": "auto",
+      "enum": [
+        "auto",
+        "openai",
+        "anthropic"
+      ],
+      "enumTitles": [
+        "Auto (Claude models use Messages)",
+        "OpenAI chat completions",
+        "Anthropic messages"
+      ]
+    },
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "editor": "select",
+      "default": "all",
+      "enum": [
+        "all",
+        "changes"
+      ],
+      "enumTitles": [
+        "All answers",
+        "Only changes since last run (gained, lost, rank up/down, citation changes)"
+      ],
+      "sectionCaption": "Run"
+    },
+    "samplesPerPrompt": {
+      "title": "Samples per prompt and model",
+      "type": "integer",
+      "default": 1,
+      "minimum": 1,
+      "maximum": 10,
+      "description": "Answers vary; 3 samples give a steadier mention rate."
+    },
+    "maxChecksPerRun": {
+      "title": "Max checks per run",
+      "type": "integer",
+      "default": 200,
+      "minimum": 1
+    },
+    "includeAnswerText": {
+      "title": "Include full answer text",
+      "type": "boolean",
+      "default": true
+    },
+    "pushSummaryRow": {
+      "title": "Add a summary row (share of voice per model)",
+      "type": "boolean",
+      "default": true
+    },
+    "maxAnswerTokens": {
+      "title": "Max answer tokens",
+      "type": "integer",
+      "default": 1200,
+      "minimum": 100
+    },
+    "systemPrompt": {
+      "title": "System prompt (optional)",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Empty is closest to a normal user asking."
+    },
+    "stateKey": {
+      "title": "State key",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Saved state for changes mode; defaults to the brand name."
+    },
+    "concurrency": {
+      "title": "Parallel requests",
+      "type": "integer",
+      "default": 4,
+      "minimum": 1,
+      "maximum": 10
+    }
+  },
+  "required": [
+    "brand",
+    "prompts"
+  ]
+}

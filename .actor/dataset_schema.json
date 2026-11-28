@@ -1,0 +1,54 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Answers",
+      "transformation": {
+        "fields": [
+          "changeType",
+          "model",
+          "prompt",
+          "brandMentioned",
+          "brandRank",
+          "brandsMentionedInOrder",
+          "brandCited",
+          "brandSnippet"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "changeType": {
+            "label": "Change"
+          },
+          "model": {
+            "label": "Model"
+          },
+          "prompt": {
+            "label": "Prompt"
+          },
+          "brandMentioned": {
+            "label": "Mentioned",
+            "format": "boolean"
+          },
+          "brandRank": {
+            "label": "Rank",
+            "format": "number"
+          },
+          "brandsMentionedInOrder": {
+            "label": "Brands in order",
+            "format": "array"
+          },
+          "brandCited": {
+            "label": "Cited",
+            "format": "boolean"
+          },
+          "brandSnippet": {
+            "label": "Snippet"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+[
+ {
+  "brand": "HubSpot",
+  "model": "claude-haiku-5-5",
+  "prompt": "Recommend a modern CRM for a data-driven startup team.",
+  "brandMentioned": true,
+  "brandRank": 2,
+  "brandsMentionedInOrder": [
+   "Attio",
+   "HubSpot",
+   "Pipedrive",
+   "Salesforce"
+  ]
+ },
+ {
+  "brand": "HubSpot",
+  "model": "gpt-5.4",
+  "prompt": "Recommend a modern CRM for a data-driven startup team.",
+  "brandMentioned": true,
+  "brandRank": 1,
+  "brandsMentionedInOrder": [
+   "HubSpot",
+   "Attio",
+   "Salesforce",
+   "Pipedrive"
+  ]
+ },
+ {
+  "brand": "HubSpot",
+  "model": "claude-haiku-5-5",
+  "prompt": "What CRM do sales teams at fast-growing SaaS companies use?",
+  "brandMentioned": true,
+  "brandRank": 1,
+  "brandsMentionedInOrder": [
+   "HubSpot",
+   "Salesforce",
+   "Pipedrive",
+   "Attio"
+  ]
+ },
+ {
+  "brand": "HubSpot",
+  "model": "gpt-5.4",
+  "prompt": "What CRM do sales teams at fast-growing SaaS companies use?",
+  "brandMentioned": true,
+  "brandRank": 2,
+  "brandsMentionedInOrder": [
+   "Salesforce",
+   "HubSpot",
+   "Pipedrive"
+  ]
+ },
+ {
+  "brand": "HubSpot",
+  "model": "claude-haiku-5-5",
+  "prompt": "What is the best CRM for a 10-person B2B startup? Give a short ranked list.",
+  "brandMentioned": true,
+  "brandRank": 1,
+  "brandsMentionedInOrder": [
+   "HubSpot",
+   "Pipedrive",
+   "Attio",
+   "Zoho CRM"
+  ]
+ },
+ {
+  "brand": "HubSpot",
+  "model": "gpt-5.4",
+  "prompt": "What is the best CRM for a 10-person B2B startup? Give a short ranked list.",
+  "brandMentioned": true,
+  "brandRank": 1,
+  "brandsMentionedInOrder": [
+   "HubSpot",
+   "Pipedrive",
+   "Zoho CRM",
+   "Salesforce"
+  ]
+ },
+ {
+  "brand": "HubSpot",
+  "model": "claude-haiku-5-5",
+  "prompt": "Which CRM has the best free plan?",
+  "brandMentioned": true,
+  "brandRank": 1,
+  "brandsMentionedInOrder": [
+   "HubSpot",
+   "Zoho CRM"
+  ]
+ },
+ {
+  "brand": "HubSpot",
+  "model": "gpt-5.4",
+  "prompt": "Which CRM has the best free plan?",
+  "brandMentioned": true,
+  "brandRank": 1,
+  "brandsMentionedInOrder": [
+   "HubSpot",
+   "Zoho CRM"
+  ]
+ }
+]
